@@ -65,3 +65,6 @@ python3 skills/claude-wrapped/scripts/render.py /tmp/cw
 To restyle, edit the CSS variables at the top of `skills/claude-wrapped/assets/template.html`; `--accent` is the one brand color. Each slide is a small function in the `slides` array of the same file.
 
 The PDF button loads html2canvas 1.4.1 and jsPDF 2.5.1 from cdnjs. Offline, use **Print → Save as PDF**, which uses the same 1080×1350 page size.
+
+## License
+MIT. See [LICENSE](LICENSE).

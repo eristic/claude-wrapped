@@ -1,0 +1,22 @@
+{
+  "top_prompt": {
+    "text": "Help me prioritize these roadmap items for next quarter.",
+    "why": "Asked 6 times and it started my longest threads. Roadmaps never sit still."
+  },
+  "behave_commands": [
+    {"command": "Shorter please.", "count": 27, "quip": "Brevity: requested, rarely granted."},
+    {"command": "Don't use em dashes.", "count": 26, "quip": "A personal crusade."},
+    {"command": "Again, without the intro.", "count": 18, "quip": "Just get to it."},
+    {"command": "Only change the second paragraph.", "count": 13, "quip": "Surgical edits only."},
+    {"command": "Be concise.", "count": 12, "quip": "See command #1."}
+  ],
+  "job_title": {
+    "title": "Senior Product Manager (and Part-Time Baker)",
+    "evidence": [
+      "Roadmaps, PRDs and OKRs in most conversations",
+      "Stakeholder emails and user interview synthesis",
+      "Recurring sourdough emergencies"
+    ]
+  },
+  "caption": "My 2026 with Claude: 60 conversations and 32,830 words read, about 2.3 hours of reading.\n\nMy top prompt: helping me prioritize the roadmap (6 times, it never sits still).\nMy #1 command to get my AI to behave: \"Shorter please.\" (27 times).\nProbable job title, according to my chat history: Senior Product Manager (and Part-Time Baker).\n\nWhat would yours say?\n\n#ClaudeWrapped #AI #ProductManagement"
+}
